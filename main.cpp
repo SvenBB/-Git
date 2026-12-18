@@ -51,7 +51,7 @@ double Calculate(double x, int n) {
 }
 
 int main() {
-    cout << "Enter Start (a), End (b), Step (h), n: ";
+    cout << "Enter Start (A), End (B), Step (H), N: ";
     double a, b, h;
     int n;
     cin >> a >> b >> h >> n;
